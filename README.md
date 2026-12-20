@@ -5,21 +5,21 @@ Name:
 Caleb Miller
 
 
-Education
-Current undergraduate student in Cybersecurity at Penn State University
-Associate's in Intelligence Analysis
+Education:
+# Current pursing undergraduate degree in Cybersecurity at Penn State University
+# Associate's in Intelligence Analysis
 
 
 Skills
-Languages: Python(learning), SQL(intermediate)
-OS: Linux, Windows, MacOS
-Tools: Splunk, MySQL, Excel, Access, Powerpoint
+# Languages: Python (advanced), SQL (intermediate), C++ (beginner)
+# OS: Linux, Windows, MacOS
+# Tools: Splunk, Tenable, Excel, Access
 
 
 Work:
-Former: full-time Intelligence Analyst in the US Army's 82nd Airborne Division
-Current: part-time Intelligence Analyst in US Army Cyber Reserves (Army Research Laboratory, Adelphi, MD)
-
+# 09/22 - 04/26: All-Source Intelligence Analyst, US Army (82nd Airborne Division) - Active Duty
+# 04/26 - present: All-Source Intelligence Analyst, US Army Cyber Reserves
+# 09/26 - present: Cyber Security Engineer Intern - Penn State Applied Research Laboratory
 
 Contact - reach out, I would love to collaborate!
 Email: calebbrycemiller@gmail.com
